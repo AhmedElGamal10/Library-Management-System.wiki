@@ -1,3 +1,4 @@
+# Library Management System
 # **To run:**
 * Install IntelliJ from JetBrains
 * Add jars packed up within the project to the build classpath
